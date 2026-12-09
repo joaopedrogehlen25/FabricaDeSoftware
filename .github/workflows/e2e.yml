@@ -3,7 +3,7 @@
 # de cada fluxo. É a evidência pedida pelo professor. Detalhes em docs/build-e-e2e.md.
 #
 # Precisa do secret EXPO_TOKEN (Settings → Secrets and variables → Actions), criado por alguém com
-# acesso ao projeto `agendasus` no expo.dev. Sem ele, o push na main só avisa e não roda nada.
+# acesso ao projeto `agendasus7` da organização `time-agendasus7` no expo.dev. Sem ele, o push na main só avisa e não roda nada.
 #
 # O banco é o Supabase local criado do zero no runner, como no CI: nada toca o banco da demonstração.
 name: E2E (build EAS + Maestro)

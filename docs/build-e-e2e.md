@@ -45,9 +45,12 @@ senha do paciente de teste vêm do `supabase/seed.sql`.
 
 ## Configurar (uma vez)
 
-Quem tem acesso ao projeto `agendasus` no expo.dev:
+Quem tem acesso à organização `time-agendasus7` no expo.dev (projeto `agendasus7`, o mesmo do `owner`, do `slug`
+e do `projectId` do `app.json`):
 
-1. Em <https://expo.dev> → **Account settings → Access tokens**, crie um token.
+1. Em <https://expo.dev>, com a organização selecionada, vá em **Configurações → Tokens de acesso**, crie um
+   robô com papel **Developer** e gere um token para ele. O token precisa ser dessa organização: de outra conta,
+   o build falha com "Entity not authorized".
 2. No GitHub: **Settings → Secrets and variables → Actions → New repository secret**, com o nome
    `EXPO_TOKEN` e o token como valor.
 
@@ -68,7 +71,7 @@ no plano gratuito).
 Abra a execução em **Actions → E2E (build EAS + Maestro)** e copie da aba **Summary**:
 
 - o link da execução (é a evidência do Maestro, com o commit);
-- o link do build no expo.dev (`https://expo.dev/accounts/agendasus/projects/app-agendasus/builds/<id>`).
+- o link do build no expo.dev (`https://expo.dev/accounts/time-agendasus7/projects/agendasus7/builds/<id>`).
 
 ## Rodar na sua máquina (sem o GitHub Actions)
 
