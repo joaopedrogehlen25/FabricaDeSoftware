@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "AgendaSUS",
-    "slug": "app-agendasus",
+    "slug": "agendasus7",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
@@ -55,9 +55,9 @@
     "extra": {
       "router": {},
       "eas": {
-        "projectId": "d2e28433-db91-47eb-b75e-4fd3463eb08a"
+        "projectId": "329d3c65-c414-4d49-a4b6-bdb2d5f30eea"
       }
     },
-    "owner": "agendasus"
+    "owner": "time-agendasus7"
   }
 }
