@@ -2,22 +2,26 @@ appId: com.anonymous.AgendaSUS
 ---
 - launchApp:
     clearState: true
-- extendedWaitUntil:
-    visible: "http://.*:80.*"
-    timeout: 180000
-- tapOn: "http://.*:80.*"
+- waitForAnimationToEnd
+- openLink:
+    link: "agendasus://expo-development-client/?url=http%3A%2F%2F10.0.2.2%3A8081"
+    autoVerify: false
 - extendedWaitUntil:
     visible: "Continue"
     timeout: 20000
     optional: true
-- tapOn:
-    text: "Continue"
-    optional: true
+- repeat:
+    while:
+      visible: "Continue"
+    times: 5
+    commands:
+      - tapOn: "Continue"
+      - waitForAnimationToEnd
 - back:
     optional: true
 - extendedWaitUntil:
     visible: "CPF"
-    timeout: 30000
+    timeout: 180000
 - tapOn: "CPF"
 - inputText: "${PACIENTE_CPF}"
 - tapOn:
